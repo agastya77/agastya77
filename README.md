@@ -26,7 +26,5 @@ I like building ML systems end to end: messy data in, explainable predictions ou
 **MLOps:** MLflow · Weights & Biases · Git
 
 ## 📫 Connect
-[LinkedIn](your-link) · [Portfolio](your-link) · [Email](mailto:you@example.com)
+[LinkedIn](www.linkedin.com/in/agastya-singal-907152275)  · [Email](mailto:contact.agastya77@gmail.com)
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" height="150"/>
