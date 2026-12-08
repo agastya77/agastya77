@@ -16,7 +16,7 @@ I like building ML systems end to end: messy data in, explainable predictions ou
 | Project | What it does | Stack |
 |---|---|---|
 
-| [**MovieLens Cold-Start Recommender**](link) | Hybrid recommender for new users and new movies, with a live demo | Python, kNN, SVD
+| [**MovieLens Cold-Start Recommender**](link) | Hybrid recommender for new users and new movies, with a live demo | Python, kNN, SVD <br>
 | [**Credit Card Fraud Detection**](link) | Fraud classification on highly imbalanced data | Python, scikit-learn |
 
 ## 🛠️ Tech Stack
